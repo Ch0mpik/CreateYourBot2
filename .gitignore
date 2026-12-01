@@ -1,0 +1,7 @@
+# Never commit these — they contain your private keys
+.env
+*.db
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
